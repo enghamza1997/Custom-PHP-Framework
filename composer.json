@@ -1,0 +1,10 @@
+{
+  "name": "hamza/mini-framework",
+  "type": "project",
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  },
+  "require": {}
+}
